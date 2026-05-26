@@ -1,7 +1,9 @@
 # OnChain Advisor
 
 > AI-powered DeFi yield optimizer on BNB Smart Chain  
-> BNB AI Hack 2026 · USDX DeFAI Track
+> BNB Hack 2026 · AI Track
+
+**GitHub:** https://github.com/greenhand-xj/onchain-advisor
 
 ---
 
@@ -234,10 +236,10 @@ The `/api/analyze` route accepts live protocol data and returns a JSON allocatio
 
 ## Hackathon / 参赛信息
 
-- **Competition:** BNB AI Hack 2026
-- **Track:** USDX DeFAI — AI-driven asset management
-- **Prize Pool:** $700,000 USD total
-- **Submission:** https://www.bnbchain.org/en/hackathons/bnb-ai-hack
+- **Competition:** BNB Hack 2026
+- **Track:** AI — Artificial Intelligence
+- **Category:** DeFi
+- **Submission:** https://www.bnbchain.org/en/blog/bnb-hack-expands-now-featuring-ai-desoc-desci-depin-tracks
 
 ---
 
