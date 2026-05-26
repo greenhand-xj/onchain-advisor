@@ -1,0 +1,23 @@
+{
+  "name": "onchain-advisor-contracts",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:testnet": "npx hardhat run scripts/deploy.ts --network bscTestnet",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.ts --network bsc",
+    "verify": "npx hardhat run scripts/verify.ts --network bscTestnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.0.0",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@nomicfoundation/edr-darwin-arm64": "^0.12.0-next.23",
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
